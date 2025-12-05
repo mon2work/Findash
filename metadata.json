@@ -1,0 +1,5 @@
+{
+  "name": "FinDash",
+  "description": "A comprehensive banking dashboard featuring accounts overview, transaction history, budget visualization with D3, and spending analytics.",
+  "requestFramePermissions": []
+}
